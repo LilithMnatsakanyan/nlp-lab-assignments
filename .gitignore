@@ -1,0 +1,48 @@
+# ═══════════════════════════════════════════════════════
+#  Personal NLP work — .gitignore
+# ═══════════════════════════════════════════════════════
+# GitHub-ի 100 MB single-file limit-ի + repo size հիգիենայի պատճառով
+# բացառված են մարզված մոդելները և ծանր binary ֆայլերը։
+# Ամեն ինչ վերարտադրելի է notebook-ներից։
+# ═══════════════════════════════════════════════════════
+
+# Trained model artifacts (regenerable from notebooks)
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.model
+*.model.wv.vectors_ngrams.npy
+*.npy
+
+# Large text/data files that can be re-downloaded
+**/rus.txt
+**/armenian_w2v.model
+**/ilur-news-corpus/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
