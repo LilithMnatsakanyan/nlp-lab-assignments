@@ -41,3 +41,8 @@ Thumbs.db
 # Logs / temp
 *.log
 *.tmp
+
+# Data not redistributed here: copyrighted poetry and the 5 MB BBC dataset (see README)
+nlp_2025_1/data/isahakyan.txt
+nlp_2025_1/data/robert_frost.txt
+nlp_2025_1/data/bbc-text.csv
