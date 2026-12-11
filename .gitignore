@@ -1,10 +1,5 @@
-# ═══════════════════════════════════════════════════════
-#  Personal NLP work — .gitignore
-# ═══════════════════════════════════════════════════════
-# GitHub-ի 100 MB single-file limit-ի + repo size հիգիենայի պատճառով
-# բացառված են մարզված մոդելները և ծանր binary ֆայլերը։
-# Ամեն ինչ վերարտադրելի է notebook-ներից։
-# ═══════════════════════════════════════════════════════
+# Trained models and large binary files are excluded (GitHub file-size limit, repo size).
+# All of them can be regenerated from the notebooks.
 
 # Trained model artifacts (regenerable from notebooks)
 *.pt
