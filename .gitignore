@@ -46,3 +46,7 @@ Thumbs.db
 nlp_2025_1/data/isahakyan.txt
 nlp_2025_1/data/robert_frost.txt
 nlp_2025_1/data/bbc-text.csv
+
+# Datasets downloaded by the notebooks
+*.npz
+imdb_word_index.json
