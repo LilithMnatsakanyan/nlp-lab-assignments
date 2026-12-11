@@ -1,4 +1,4 @@
-# NLP coursework
+# NLP lab assignments
 
 My homework for two semesters of the NLP course taught by [Karen Nikoghosyan](https://github.com/karennik98): from text cleaning, Naive Bayes and hidden Markov models to word embeddings, recurrent networks, sequence-to-sequence translation with attention, and fine-tuning BERT.
 
